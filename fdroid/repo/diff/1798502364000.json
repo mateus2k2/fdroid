@@ -1,0 +1,14 @@
+{
+  "repo": {
+    "timestamp": 1798502385000
+  },
+  "packages": {
+    "org.cygnusx1.continuum": {
+      "versions": {
+        "48faa2105f8a317f615d4fa6dfd16251592849c7643a21153bd01854afdf369a": {
+          "releaseChannels": null
+        }
+      }
+    }
+  }
+}
